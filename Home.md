@@ -30,3 +30,11 @@ Welcome to the pixel_n_semicolon wiki!
 
 <img width="1281" alt="image" src="https://github.com/1st-PARD-APP-PART/pixel_n_semicolon/assets/109461985/96276ae4-ac46-4273-a00d-9c626db3d2d4">
 
+<img width="1281" alt="image" src="https://github.com/1st-PARD-APP-PART/pixel_n_semicolon/assets/109461985/6ebf7ed5-a1cc-4c56-a559-e85af6608338">
+
+<img width="1281" alt="image" src="https://github.com/1st-PARD-APP-PART/pixel_n_semicolon/assets/109461985/b27e586e-b65e-4201-b603-899bf4982af1">
+
+<img width="1281" alt="image" src="https://github.com/1st-PARD-APP-PART/pixel_n_semicolon/assets/109461985/c2283a3c-c548-4193-9c75-e2d9d84e0f69">
+
+<img width="1281" alt="image" src="https://github.com/1st-PARD-APP-PART/pixel_n_semicolon/assets/109461985/dc87dde0-5e83-4869-9a37-7bee5b111dec">
+
